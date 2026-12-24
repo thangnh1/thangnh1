@@ -16,7 +16,6 @@
 ┃   ┗━━ <a href="https://www.linkedin.com/in/beenguyen1">a linkedin, where I behave</a>
 ┗━━ 🐛 known issues
     ┣━━ over-documents everything
-    ┣━━ explains PSI unprompted
     ┗━━ status: wontfix
 </pre>
 
