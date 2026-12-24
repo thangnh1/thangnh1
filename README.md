@@ -1,8 +1,13 @@
 <pre>
 🐝 <b>bee</b> - 99% debugging, 1% actual science
-┣━━ 🤔 questions I can't leave alone
+┣━━ 🤔 questions I can't leave alone (code's out)
 ┃   ┣━━ <a href="https://github.com/thangnh1/budgeted-targeting-mnar">is your clever model actually better than random?</a>
 ┃   ┗━━ <a href="https://github.com/thangnh1/fm12-drift">did the data drift, or did you just get unlucky?</a>
+┣━━ 🧲 easily distracted by (still cooking)
+┃   ┣━━ models that admit when they're not sure
+┃   ┣━━ validation scores that flatter you
+┃   ┣━━ what "bn" means in Vietnamese (it depends)
+┃   ┗━━ whether AI is a tutor or a shortcut
 ┣━━ 🎪 please touch
 ┃   ┗━━ <a href="https://portfolio.beebongbenh.com">a page built by tiny agents</a> (push them too hard and they go on strike)
 ┣━━ ☁️ bồng bềnh
