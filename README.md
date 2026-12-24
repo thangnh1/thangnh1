@@ -7,6 +7,8 @@
 ┃   ┗━━ <a href="https://portfolio.beebongbenh.com">a page built by tiny agents</a> (push them too hard and they go on strike)
 ┣━━ ☁️ bồng bềnh
 ┃   ┗━━ <a href="https://beebongbenh.com">a blog about data, in Vietnamese</a>
+┣━━ 👔 business casual
+┃   ┗━━ <a href="https://www.linkedin.com/in/beenguyen1">a linkedin, where I behave</a>
 ┗━━ 🐛 known issues
     ┣━━ over-documents everything
     ┣━━ explains PSI unprompted
