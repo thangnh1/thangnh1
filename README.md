@@ -1,9 +1,9 @@
 <pre>
-🐝 <b>bee</b> - 99% debugging, 1% actual science
-┣━━ 🤔 questions I can't leave alone (code's out)
+🐝 <b>bee</b> - data scientist. 99% debugging, 1% actual science
+┣━━ 🤔 questions I've answered, sort of
 ┃   ┣━━ <a href="https://github.com/thangnh1/budgeted-targeting-mnar">is your clever model actually better than random?</a>
 ┃   ┗━━ <a href="https://github.com/thangnh1/fm12-drift">did the data drift, or did you just get unlucky?</a>
-┣━━ 🧲 easily distracted by (still cooking)
+┣━━ 🧲 still chasing
 ┃   ┣━━ models that admit when they're not sure
 ┃   ┣━━ validation scores that flatter you
 ┃   ┣━━ what "bn" means in Vietnamese (it depends)
